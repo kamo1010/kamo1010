@@ -50,21 +50,45 @@ An archived sample application for **real-time forum chat**, reflecting my backe
 
 ## Research & conference work
 
-Selected work listed in my CV. English titles below are descriptive translations; full bibliographic details and paper links will be added when available.
+### Conference paper · 2023
 
-| Work | Context & recognition |
-| :--- | :--- |
-| **Development of a Data Management and Analysis Platform for an AI-based Defense Surveillance and Reconnaissance System** | Paper listed in my CV under the Korea Artificial Intelligence Association |
-| **Preemptive Prevention of Training Injuries Using Military Medical Records** | Excellence Award, 3rd Army Big Data Analysis Competition · [Related code](https://github.com/kamo1010/injury-big-data) |
-| **Development of a Survival Prediction Model Using Military Medical Records** | Excellence Award, 54th Conference on Military Medicine and International Military Trauma Awards |
+**Development of Data Management and Analysis Platform for Defense AI Surveillance and Reconnaissance System**  
+국방 AI 감시 정찰 체계를 위한 국방 데이터 관리 및 분석 플랫폼 개발
 
-<!-- PUBLICATION TEMPLATE
-### Exact paper title
-Authors: ... | Venue: ... | Year: ...
-One-sentence contribution.
-[Paper](verified DOI or publisher URL) · [Code](public repository URL) · [Slides](public slides URL)
-Use verified author order and distinguish journal papers, conference papers, presentations, and awards.
--->
+Bae Gi Min, **Yang Kyung Mo**, Lee Seung Min, Lee Hak Jin, Lee Jang Hyong.  
+*The 4th Korea Artificial Intelligence Conference*, pp. 200–201.
+
+Proposes an integrated platform for synthetic data generation, real-world data collection, automatic labeling, and computer vision model development.
+
+**Computer vision · Synthetic data · Automatic labeling · YOLO · MobileSAM**
+
+<details>
+<summary>Companion presentation</summary>
+
+Presented on **21 September 2023**, at the 4th Korea Artificial Intelligence Conference. The presentation credits 김세옥, 배기민, 양경모, 이승민, 이학진, 이장형; the proceedings paper credits the five authors listed above.
+
+</details>
+
+### Conference presentation · 14 September 2023
+
+**군 의무후송기록의 빅데이터를 통한 생존 예측 모형 개발**  
+*Development of a Survival Prediction Model Using Military Medical Evacuation Records* — English translation
+
+**Presenter: Kyung Mo Yang** · Korea Army Research Center for Future and Innovation  
+*제54차 군진의학 및 2023년 국제군진외상 학술대회*
+
+Explores data preprocessing, categorical encoding, and classification models for survival prediction from medical evacuation records.
+
+**Tabular machine learning · Logistic regression · Random Forest · Gradient boosting · XGBoost · CatBoost**  
+Excellence Award, as recorded in my CV.
+
+### Research competition · Injury prevention
+
+**Preemptive Prevention of Training Injuries Using Military Medical Records** — descriptive English title  
+*3rd Army Big Data Analysis Competition* · Excellence Award, as recorded in my CV.
+
+Related public notebooks cover Random Forest modeling and SHAP interpretation.  
+[Explore research code →](https://github.com/kamo1010/injury-big-data)
 
 ## What I work on
 

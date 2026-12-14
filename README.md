@@ -11,6 +11,8 @@ Turning simulation data into predictive models and practical engineering workflo
 
 </div>
 
+[Projects](#selected-projects) · [Research](#research--conference-work) · [Expertise](#what-i-work-on) · [Background](#background)
+
 ---
 
 ## About me
@@ -20,6 +22,49 @@ I am an Application Engineer at **Ansys, part of Synopsys**, working at the inte
 My work spans AI surrogates for 3D physics, reduced-order modeling, digital twins, and simulation-driven optimization. I also lead a small application engineering working group exploring **agents for engineering workflows**, connecting customer needs with product and R&D teams.
 
 Previously, I developed backend software for engineering knowledge and data management at **Digital Product Simulation in France**. I hold an engineering degree from **ISAE-ENSMA**, with a specialization in computer science and avionics, and a master's degree in Big Data.
+
+## Selected projects
+
+### Injury prediction & explainable machine learning
+
+A public research code archive with notebooks for **Random Forest modeling** and **SHAP interpretation**, connected to my work on injury prevention using military medical records.
+
+**Python · Jupyter · Random Forest · SHAP**  
+[Explore repository →](https://github.com/kamo1010/injury-big-data) · Archived
+
+### OpenAPI documentation for Java services
+
+A sample showing how to generate **OpenAPI documentation for a RESTful web service implemented in Java 8**.
+
+**Java · REST APIs · OpenAPI**  
+[Explore repository →](https://github.com/kamo1010/openApiGen)
+
+### Real-time WebSocket application
+
+An archived sample application for **real-time forum chat**, reflecting my backend and web application development background.
+
+**Java · WebSocket · Web applications**  
+[Explore repository →](https://github.com/kamo1010/prototype-2) · Archived
+
+[Browse all public repositories →](https://github.com/kamo1010?tab=repositories&type=source)
+
+## Research & conference work
+
+Selected work listed in my CV. English titles below are descriptive translations; full bibliographic details and paper links will be added when available.
+
+| Work | Context & recognition |
+| :--- | :--- |
+| **Development of a Data Management and Analysis Platform for an AI-based Defense Surveillance and Reconnaissance System** | Paper listed in my CV under the Korea Artificial Intelligence Association |
+| **Preemptive Prevention of Training Injuries Using Military Medical Records** | Excellence Award, 3rd Army Big Data Analysis Competition · [Related code](https://github.com/kamo1010/injury-big-data) |
+| **Development of a Survival Prediction Model Using Military Medical Records** | Excellence Award, 54th Conference on Military Medicine and International Military Trauma Awards |
+
+<!-- PUBLICATION TEMPLATE
+### Exact paper title
+Authors: ... | Venue: ... | Year: ...
+One-sentence contribution.
+[Paper](verified DOI or publisher URL) · [Code](public repository URL) · [Slides](public slides URL)
+Use verified author order and distinguish journal papers, conference papers, presentations, and awards.
+-->
 
 ## What I work on
 
